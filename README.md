@@ -27,3 +27,14 @@ Each 41-second micro-lesson uses a fictional example, a knowledge check and a pr
 Confirm the designated school lead and backup, test an accessible reporting route, and verify current emergency, child protection and cybercrime contacts with the relevant authorities. Teach from fictional examples. Keep actual disclosures, names, contact details, messages and images out of the public repository, class demonstrations and ordinary coaching records.
 
 [Official referral starting points and other references](REFERENCES.md) · [WUM project portfolio](https://wum-advisory.vercel.app/#/projects)
+
+## Project relevancy and target population
+
+[![Planning relevancy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FDigital-Safety-and-Reporting-for-Schools%2Fmain%2Fvisuals%2Fgenerated%2Frelevancy.json)](visuals/generated/assessment.md)
+[![Planned SDG alignment](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FDigital-Safety-and-Reporting-for-Schools%2Fmain%2Fvisuals%2Fgenerated%2Fsdg.json)](visuals/project.json)
+
+![Planned target population by group. Planning categories and sources are in the demographic table.](visuals/generated/demographics.svg)
+
+[Demographic table and source](visuals/generated/demographics.md) · [Scoring and update guide](VISUALIZATION.md)
+
+Target groups and settings are planning assumptions pending field validation.
